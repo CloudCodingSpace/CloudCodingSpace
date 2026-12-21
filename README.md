@@ -56,7 +56,7 @@ Favorite language: C.
 
 ---
 
-## 🎮 Graphics APIs
+## Graphics APIs
 
 ![OpenGL](https://img.shields.io/badge/OpenGL-111111?style=for-the-badge&logo=opengl)
 ![Vulkan](https://img.shields.io/badge/Vulkan-111111?style=for-the-badge&logo=vulkan)
@@ -75,22 +75,24 @@ Favorite language: C.
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=CloudCodingSpace&show_icons=true&theme=tokyonight" height="180"/>
-  
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=CloudCodingSpace&layout=compact&theme=tokyonight" height="180"/>
+<img src="https://github-stats-extended.vercel.app/api?username=CloudCodingSpace&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats" />
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=CloudCodingSpace&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=CloudCodingSpace&theme=tokyonight"/>
+<img src="https://streak-stats.demolab.com/?user=CloudCodingSpace&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
-
----
 
 ## Contribution Graph
 
-[![CloudCodingSpace github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=CloudCodingSpace&theme=tokyo-night)](https://github.com/CloudCodingSpace)
+<p align="center">
 
----
+<a href="https://github.com/CloudCodingSpace">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=CloudCodingSpace&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
+</a>
+
+</p>
 
 ## Interests
 
