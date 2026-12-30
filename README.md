@@ -1,7 +1,7 @@
 <h1 align="center">Hello!! I'm CloudCodingSpace</h1>
 <h3 align="Left">A low level dev enjoyer • C/C++ Developer • Vulkan/Graphics Enthusiast • Engine Programmer</h3>
 
-<p align="left">
+<p align="left">-
   Currently building <b>MeltedForge</b> — a custom game engine written in C using Vulkan.
 </p>
 
@@ -47,7 +47,6 @@ A small compute shader based on Vulkan 1.0 which renders a Cake using only maths
 ![C](https://img.shields.io/badge/C-111111?style=for-the-badge&logo=c)
 ![C++](https://img.shields.io/badge/C++-111111?style=for-the-badge&logo=cplusplus)
 ![GLSL](https://img.shields.io/badge/GLSL-111111?style=for-the-badge&logo=opengl)
-![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python)
 ![Java](https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk)
 
 Primarily working with C & C++.
